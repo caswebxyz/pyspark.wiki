@@ -1,3 +1,3 @@
-`import findspark
-findspark.init()
-findspark.find()`
+Create a community DataBricks Account
+![](1.DataBricks Account.png)
+
