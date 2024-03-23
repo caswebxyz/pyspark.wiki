@@ -23,5 +23,7 @@ Workspace location
 - Format and Cleanse data
 - Fetch top rows using sql interpreter 
 
-Download csv dataset from - 
+Download csv dataset from - https://github.com/caswebxyz/pyspark/blob/main/googlestore.csv
+```python
 ![](https://github.com/caswebxyz/pyspark/blob/main/pyspark%20table%20example.ipynb)
+```
