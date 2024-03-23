@@ -25,5 +25,5 @@ Workspace location
 
 Download csv dataset from - https://github.com/caswebxyz/pyspark/blob/main/googlestore.csv
 
-![](https://github.com/caswebxyz/pyspark/blob/main/pyspark%20table%20example.ipynb)
+![](https://github.com/caswebxyz/pyspark/blob/main/pyspark%20table%20example.ipynb)[https://github.com/caswebxyz/pyspark/blob/main/pyspark%20table%20example.ipynb](https://github.com/caswebxyz/pyspark/blob/main/pyspark%20table%20example.ipynb)
 
