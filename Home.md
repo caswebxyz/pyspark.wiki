@@ -4,3 +4,6 @@ Create a community DataBricks Account
 
 Create a Cluster using Compute option
 ![](https://github.com/caswebxyz/pyspark/blob/main/2.%20Compute%20Cluster.png)
+
+Click on Compute option after mention name
+![](https://github.com/caswebxyz/pyspark/blob/main/3.%20Compute%20Cluster.png)
