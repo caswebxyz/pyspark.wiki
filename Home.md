@@ -13,3 +13,5 @@ Once the Cluster is ready - Create a Notebook
 
 Workspace location
 ![](https://github.com/caswebxyz/pyspark/blob/main/5.%20Create%20Notebook%20-%20workspace%20loc.png)
+
+![](https://databricks-prod-cloudfront.cloud.databricks.com/public/4027ec902e239c93eaaa8714f173bcfc/7173136555110863/1315304516185615/4073385041663006/latest.html)
