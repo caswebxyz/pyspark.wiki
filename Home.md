@@ -7,3 +7,6 @@ Create a Cluster using Compute option
 
 Click on Compute option after mention name
 ![](https://github.com/caswebxyz/pyspark/blob/main/3.%20Compute%20Cluster.png)
+
+Once the Cluster is ready - Create a Notebook
+![](https://github.com/caswebxyz/pyspark/blob/main/4.%20Create%20Notebook.png)
